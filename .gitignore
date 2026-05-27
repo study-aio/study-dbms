@@ -1,0 +1,74 @@
+# 학습 리소스 (대용량 설치 파일 / 강의 자료 등)
+resource/
+**/resource/
+drivers/
+**/drivers/
+workspace/
+**/workspace/
+강사님이 보내주신 파일/
+**/강사님이 보내주신 파일/
+
+# 원본 메모 (README.md에 통합되어 있음)
+memo/
+**/memo/
+
+# 바로가기 / 링크
+*.lnk
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE / 에디터
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# DBeaver
+.dbeaver/
+.dbeaver-data-sources.xml
+.metadata/
+
+# 로그 / 임시 파일
+*.log
+*.tmp
+*.bak
+*.cache
+
+# 빌드 산출물
+bin/
+obj/
+target/
+build/
+dist/
+out/
+
+# 데이터베이스 덤프 / 백업
+*.sql.bak
+*.dump
+*.dmp
+*.bak
+
+# 압축 파일 (설치 파일)
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# 환경 변수 / 비밀 정보
+.env
+.env.*
+*.key
+*.pem
+*.crt
+secrets/
